@@ -13,9 +13,9 @@ int main(void)
 	int i;
 
 	i = 0;
-	while(i < 26)
+	while (i < 26) 
 	{
-		putchar('z'- i);
+		putchar('z' - i);
 		i++;
 	}
 	putchar('\n');
