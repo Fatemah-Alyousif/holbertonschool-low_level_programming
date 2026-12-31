@@ -3,9 +3,9 @@
 /**
  * main - Entry point
  *
- * Descripion: print lowercase alphabet then uppercase
+ * Description: print lowercase alphabet then uppercase
  *
- * return: Alwaays 0 (Sucess)
+ * Return: Always 0 (Success)
  */
 int main(void)
 {
@@ -17,7 +17,7 @@ int main(void)
 		putchar('a' + i);
 		i++;
 	}
-	i = 0; 
+	i = 0;
 	while (i < 26)
 	{
 		putchar('A' + i);
