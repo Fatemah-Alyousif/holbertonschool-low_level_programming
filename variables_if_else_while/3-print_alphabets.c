@@ -3,9 +3,9 @@
 /**
  * main - Entry point
  *
- * descripion: print lowercase alphabet then uppercase
+ * Descripion: print lowercase alphabet then uppercase
  *
- * return: always 0 (sucess)
+ * return: Alwaays 0 (Sucess)
  */
 int main(void)
 {
