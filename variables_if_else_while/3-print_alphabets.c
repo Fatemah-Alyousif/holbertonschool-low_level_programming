@@ -17,13 +17,12 @@ int main(void)
 		putchar('a' + i);
 		i++;
 	}
-        i = 0;
-        while (i < 26)
+	i = 0; 
+	while (i < 26)
 	{
-	        putchar('A' + i);
+		putchar('A' + i);
 		i++;
 	}
 	putchar('\n');
-        return (0);
+	return (0);
 }
-
